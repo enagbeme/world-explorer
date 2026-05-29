@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | World Explorer</title>
+    <meta name="description" content="Get in touch with World Explorer. We'd love to hear from fellow explorers and travel enthusiasts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-text">World Explorer</div>
+        <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav-logo">EXPLORER</a>
+        <ul class="nav-links">
+            <li><a href="../index.html#countries">Countries</a></li>
+            <li><a href="../index.html#gallery">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-line"></div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="../index.html#countries">Countries</a>
+        <a href="../index.html#gallery">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="page-header-content">
+            <div class="intro-label">Reach Out</div>
+            <h1 class="page-title">Get in <em>Touch</em></h1>
+            <p class="page-subtitle">Have a question, a travel story, or just want to say hello? We'd love to hear from you.</p>
+        </div>
+    </header>
+
+    <!-- Contact Content -->
+    <section class="contact-section">
+
+        <!-- Contact Cards -->
+        <div class="contact-grid reveal">
+            <div class="contact-card">
+                <div class="contact-card-icon">&#128231;</div>
+                <div class="contact-card-label">Email</div>
+                <div class="contact-card-value">
+                    <a href="mailto:hello@worldexplorer.com">hello@worldexplorer.com</a>
+                </div>
+            </div>
+            <div class="contact-card">
+                <div class="contact-card-icon">&#127759;</div>
+                <div class="contact-card-label">Location</div>
+                <div class="contact-card-value">Everywhere & Anywhere</div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form reveal" action="#" onsubmit="handleContactSubmit(event)">
+            <h3 class="form-title">Send Us a Message</h3>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label" for="name">Your Name</label>
+                    <input class="form-input" type="text" id="name" name="name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="email">Your Email</label>
+                    <input class="form-input" type="email" id="email" name="email" placeholder="john@example.com" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="subject">Subject</label>
+                <input class="form-input" type="text" id="subject" name="subject" placeholder="What's on your mind?">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-textarea" id="message" name="message" placeholder="Tell us your story, ask a question, or share your favorite travel memory..." required></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">EXPLORER</div>
+        <div class="footer-nav">
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p class="footer-text">Crafted with passion by <a href="#">Enoch Enagbem</a> &copy; 2026</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const form = e.target;
+            const name = form.querySelector('#name').value;
+            const btn = form.querySelector('.form-submit');
+
+            btn.textContent = 'Sending...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                form.reset();
+                btn.textContent = 'Message Sent!';
+                btn.style.background = '#2ecc71';
+
+                setTimeout(() => {
+                    btn.textContent = 'Send Message';
+                    btn.style.background = '';
+                    btn.disabled = false;
+                }, 3000);
+            }, 1200);
+        }
+    </script>
+</body>
+</html>

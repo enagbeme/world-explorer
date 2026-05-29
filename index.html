@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Explorer | Discover What Makes Each Country Unique</title>
+    <meta name="description" content="Explore the world's most fascinating countries. Discover unique cultures, landscapes, and stories from Japan to Kenya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-text">World Explorer</div>
+        <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <a href="index.html" class="nav-logo">EXPLORER</a>
+        <ul class="nav-links">
+            <li><a href="#countries">Countries</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+        <!-- Mobile hamburger -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-line"></div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#countries">Countries</a>
+        <a href="#gallery">Gallery</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-eyebrow">A Journey Across Borders</div>
+            <h1 class="hero-title">Discover the<br><em>World</em></h1>
+            <p class="hero-sub">Every country tells a story. Explore what makes each corner of our planet uniquely extraordinary.</p>
+            <a href="#countries" class="hero-cta">
+                Begin the Journey
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+            </a>
+        </div>
+        <div class="hero-scroll-line"></div>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro">
+        <div class="divider" style="margin-bottom: 48px;">
+            <div class="divider-line"></div>
+            <div class="divider-diamond"></div>
+            <div class="divider-line"></div>
+        </div>
+        <div class="reveal">
+            <div class="intro-label">Why Travel Matters</div>
+            <p class="intro-text">
+                The world is a book, and those who do not travel read only <em>one page</em>.
+                From ancient temples to frozen fjords, every destination carries a rhythm,
+                a flavor, a spirit that cannot be found anywhere else on Earth.
+            </p>
+        </div>
+    </section>
+
+    <!-- Countries -->
+    <div id="countries">
+
+        <!-- Japan -->
+        <section class="country-section">
+            <div class="country-image reveal-left">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1200&q=80" alt="Japan - Mount Fuji and cherry blossoms" loading="lazy">
+                <div class="country-image-overlay"></div>
+                <div class="country-number">01</div>
+            </div>
+            <div class="country-info reveal">
+                <div class="country-accent-line accent-japan"></div>
+                <div class="country-tag tag-japan">Asia / East</div>
+                <h2 class="country-name">Japan</h2>
+                <p class="country-subtitle">Where tradition meets the future</p>
+                <p class="country-desc">
+                    A land of contrasts where ancient temples stand beside neon-lit skyscrapers.
+                    Japan's devotion to craftsmanship, harmony, and respect creates an experience
+                    that transforms every visitor.
+                </p>
+                <div class="country-facts">
+                    <div class="fact">
+                        <div class="fact-value">6,852</div>
+                        <div class="fact-label">Islands</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">2,000+</div>
+                        <div class="fact-label">Years of History</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">21</div>
+                        <div class="fact-label">UNESCO Sites</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Iceland -->
+        <section class="country-section reverse">
+            <div class="country-image reveal-left">
+                <img src="https://images.unsplash.com/photo-1504829857797-ddff29c27927?w=1200&q=80" alt="Iceland - Northern Lights" loading="lazy">
+                <div class="country-image-overlay"></div>
+                <div class="country-number">02</div>
+            </div>
+            <div class="country-info reveal">
+                <div class="country-accent-line accent-iceland"></div>
+                <div class="country-tag tag-iceland">Europe / North Atlantic</div>
+                <h2 class="country-name">Iceland</h2>
+                <p class="country-subtitle">The land of fire and ice</p>
+                <p class="country-desc">
+                    Glaciers carve through volcanic landscapes beneath dancing auroras.
+                    Iceland is raw, untamed nature at its most powerful and beautiful,
+                    where geysers erupt and waterfalls thunder into ancient canyons.
+                </p>
+                <div class="country-facts">
+                    <div class="fact">
+                        <div class="fact-value">130</div>
+                        <div class="fact-label">Volcanoes</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">10K+</div>
+                        <div class="fact-label">Waterfalls</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">24hr</div>
+                        <div class="fact-label">Summer Sun</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Morocco -->
+        <section class="country-section">
+            <div class="country-image reveal-left">
+                <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?w=1200&q=80" alt="Morocco - Colorful streets" loading="lazy">
+                <div class="country-image-overlay"></div>
+                <div class="country-number">03</div>
+            </div>
+            <div class="country-info reveal">
+                <div class="country-accent-line accent-morocco"></div>
+                <div class="country-tag tag-morocco">Africa / North</div>
+                <h2 class="country-name">Morocco</h2>
+                <p class="country-subtitle">Colors of the ancient desert</p>
+                <p class="country-desc">
+                    Spice-scented souks, labyrinthine medinas, and Saharan sunsets
+                    paint a sensory masterpiece. Morocco is where African, Arab,
+                    and European cultures weave together in breathtaking harmony.
+                </p>
+                <div class="country-facts">
+                    <div class="fact">
+                        <div class="fact-value">9</div>
+                        <div class="fact-label">UNESCO Sites</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">1,200</div>
+                        <div class="fact-label">Year-old Medinas</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">3</div>
+                        <div class="fact-label">Cultures Merged</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brazil -->
+        <section class="country-section reverse">
+            <div class="country-image reveal-left">
+                <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=1200&q=80" alt="Brazil - Rio de Janeiro" loading="lazy">
+                <div class="country-image-overlay"></div>
+                <div class="country-number">04</div>
+            </div>
+            <div class="country-info reveal">
+                <div class="country-accent-line accent-brazil"></div>
+                <div class="country-tag tag-brazil">South America</div>
+                <h2 class="country-name">Brazil</h2>
+                <p class="country-subtitle">The rhythm of life itself</p>
+                <p class="country-desc">
+                    From the thundering Iguazu Falls to the pulsing streets of Carnival,
+                    Brazil overflows with energy, passion, and natural wonder. The Amazon
+                    alone holds 10% of all species on Earth.
+                </p>
+                <div class="country-facts">
+                    <div class="fact">
+                        <div class="fact-value">60%</div>
+                        <div class="fact-label">Amazon Rainforest</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">7,491</div>
+                        <div class="fact-label">KM Coastline</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">200+</div>
+                        <div class="fact-label">Ethnicities</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Norway -->
+        <section class="country-section">
+            <div class="country-image reveal-left">
+                <img src="https://images.unsplash.com/photo-1520769669658-f07657f5a307?w=1200&q=80" alt="Norway - Fjords" loading="lazy">
+                <div class="country-image-overlay"></div>
+                <div class="country-number">05</div>
+            </div>
+            <div class="country-info reveal">
+                <div class="country-accent-line accent-norway"></div>
+                <div class="country-tag tag-norway">Europe / Scandinavia</div>
+                <h2 class="country-name">Norway</h2>
+                <p class="country-subtitle">Kingdom of fjords and light</p>
+                <p class="country-desc">
+                    Dramatic fjords cut through towering cliffs while the Northern
+                    Lights dance above. Norway is nature's cathedral, a place of
+                    profound silence, staggering beauty, and Viking heritage.
+                </p>
+                <div class="country-facts">
+                    <div class="fact">
+                        <div class="fact-value">1,190</div>
+                        <div class="fact-label">Fjords</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">50K</div>
+                        <div class="fact-label">Islands</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">#1</div>
+                        <div class="fact-label">Quality of Life</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kenya -->
+        <section class="country-section reverse">
+            <div class="country-image reveal-left">
+                <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1200&q=80" alt="Kenya - Safari wildlife" loading="lazy">
+                <div class="country-image-overlay"></div>
+                <div class="country-number">06</div>
+            </div>
+            <div class="country-info reveal">
+                <div class="country-accent-line accent-kenya"></div>
+                <div class="country-tag tag-kenya">Africa / East</div>
+                <h2 class="country-name">Kenya</h2>
+                <p class="country-subtitle">The heart of the wild</p>
+                <p class="country-desc">
+                    Witness the Great Migration across endless savannas,
+                    stand at the equator, and discover the birthplace of
+                    humanity. Kenya is where the wild roams free and
+                    cultures thrive with resilient beauty.
+                </p>
+                <div class="country-facts">
+                    <div class="fact">
+                        <div class="fact-value">50+</div>
+                        <div class="fact-label">National Parks</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">1.5M</div>
+                        <div class="fact-label">Migrating Animals</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">44</div>
+                        <div class="fact-label">Ethnic Groups</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Stats Banner -->
+    <div class="stats-banner">
+        <div class="stats-grid reveal">
+            <div>
+                <div class="stat-item-number">195</div>
+                <div class="stat-item-label">Countries</div>
+            </div>
+            <div>
+                <div class="stat-item-number">7,000+</div>
+                <div class="stat-item-label">Languages</div>
+            </div>
+            <div>
+                <div class="stat-item-number">1,154</div>
+                <div class="stat-item-label">UNESCO Sites</div>
+            </div>
+            <div>
+                <div class="stat-item-number">8B</div>
+                <div class="stat-item-label">Stories to Tell</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery -->
+    <section class="gallery-section" id="gallery">
+        <div class="gallery-header reveal">
+            <div class="intro-label">Captured Moments</div>
+            <h2 style="font-family: var(--serif); font-size: clamp(2rem,4vw,3rem); font-weight:700; letter-spacing:-1.5px;">Wonders of the World</h2>
+        </div>
+        <div class="gallery-track">
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?w=600&q=80" alt="Santorini, Greece" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Santorini</div>
+                    <div class="gallery-card-loc">Greece</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=600&q=80" alt="Taj Mahal, India" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Taj Mahal</div>
+                    <div class="gallery-card-loc">India</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=600&q=80" alt="Sydney, Australia" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Sydney Harbour</div>
+                    <div class="gallery-card-loc">Australia</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600&q=80" alt="Paris, France" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Eiffel Tower</div>
+                    <div class="gallery-card-loc">France</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=600&q=80" alt="Dubai, UAE" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Dubai Skyline</div>
+                    <div class="gallery-card-loc">United Arab Emirates</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=600&q=80" alt="Machu Picchu, Peru" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Machu Picchu</div>
+                    <div class="gallery-card-loc">Peru</div>
+                </div>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?w=600&q=80" alt="Santorini, Greece" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Santorini</div>
+                    <div class="gallery-card-loc">Greece</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=600&q=80" alt="Taj Mahal, India" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Taj Mahal</div>
+                    <div class="gallery-card-loc">India</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=600&q=80" alt="Sydney, Australia" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Sydney Harbour</div>
+                    <div class="gallery-card-loc">Australia</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600&q=80" alt="Paris, France" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Eiffel Tower</div>
+                    <div class="gallery-card-loc">France</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=600&q=80" alt="Dubai, UAE" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Dubai Skyline</div>
+                    <div class="gallery-card-loc">United Arab Emirates</div>
+                </div>
+            </div>
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=600&q=80" alt="Machu Picchu, Peru" loading="lazy">
+                <div class="gallery-card-overlay">
+                    <div class="gallery-card-title">Machu Picchu</div>
+                    <div class="gallery-card-loc">Peru</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="quote-section">
+        <div class="reveal">
+            <div class="quote-mark">"</div>
+            <p class="quote-text">
+                Travel is fatal to prejudice, bigotry, and narrow-mindedness.
+                Broad, wholesome, charitable views of men and things cannot be
+                acquired by vegetating in one little corner of the earth.
+            </p>
+            <div class="quote-author">Mark Twain</div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="explore">
+        <div class="cta-bg-text">EXPLORE</div>
+        <div class="cta-content reveal">
+            <h2 class="cta-title">Ready to explore<br><em>your next chapter?</em></h2>
+            <p class="cta-desc">
+                The world is waiting. Every journey begins with a single step,
+                and every destination has something extraordinary to teach you.
+            </p>
+            <a href="pages/about.html" class="cta-btn">Learn More About Us</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">EXPLORER</div>
+        <div class="footer-nav">
+            <a href="index.html">Home</a>
+            <a href="pages/about.html">About</a>
+            <a href="pages/contact.html">Contact</a>
+        </div>
+        <p class="footer-text">Crafted with passion by <a href="#">Enoch Enagbem</a> &copy; 2026</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
